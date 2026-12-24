@@ -999,7 +999,7 @@ function ExploreScreen() {
           {[
             { name: "Dublar Char", category: "Beach & Forest", rating: 4.8, img: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?fit=crop&w=400&q=80" },
             { name: "Hiron Point", category: "Nature Reserve", rating: 4.7, img: "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?fit=crop&w=400&q=80" },
-            { name: "Riverside Park", category: "Public Park", rating: 4.2, img: "https://images.unsplash.com/photo-1582533561751-ef6f6ab93a2e?fit=crop&w=400&q=80" }
+            { name: "Riverside Park", category: "Public Park", rating: 4.2, img: "https://unsplash.com/photos/green-leafed-plant-BrYFDKBJrjE" }
           ].map((loc, i) => (
             <motion.div 
                whileTap={{ scale: 0.98 }}
